@@ -6,5 +6,5 @@ jobs:
 
     steps:
       - name: test1
-        run: "Hello how are you"
+        run: echo "Hello how are you"
 
