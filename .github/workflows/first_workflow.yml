@@ -1,0 +1,10 @@
+name: validate
+on: workflow_dispatch
+jobs:
+  first_test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: test1
+        run: "Hello how are you"
+
